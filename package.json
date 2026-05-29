@@ -1,0 +1,25 @@
+{
+  "name": "@makepay/oracle-commerce",
+  "version": "0.1.0",
+  "description": "Oracle CX Commerce Generic Payment webhook service for MakePay hosted checkout.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "oracle-commerce",
+    "cx-commerce",
+    "payments",
+    "generic-payment",
+    "webhooks"
+  ],
+  "engines": {
+    "node": ">=20"
+  }
+}
+

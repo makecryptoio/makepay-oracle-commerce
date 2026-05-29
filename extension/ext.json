@@ -1,0 +1,16 @@
+{
+  "extensionID": "replace-with-oracle-generated-extension-id",
+  "developerID": "makepay",
+  "createdBy": "MakePay",
+  "name": "MakePay Generic Payment",
+  "version": 1,
+  "description": "Oracle CX Commerce Generic Payment integration for MakePay hosted checkout.",
+  "paymentGateways": [
+    {
+      "gatewayId": "makepayGenericPayment",
+      "displayName": "MakePay",
+      "paymentType": "generic"
+    }
+  ]
+}
+
